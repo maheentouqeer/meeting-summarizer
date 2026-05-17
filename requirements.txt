@@ -1,0 +1,5 @@
+gradio==5.38.0
+faster-whisper
+gTTS
+requests
+torch
